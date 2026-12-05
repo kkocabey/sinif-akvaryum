@@ -1,0 +1,12 @@
+{
+  "students": [
+    {
+      "code": "KAPLAN34",
+      "name": "Örnek Öğrenci",
+      "avatar": { "skin": 0, "hair": 0, "hairColor": "#4b3621", "outfit": 0, "outfitColor": "#3b82f6", "accessory": "none" },
+      "fish": { "color": "#f59e0b", "feedCount": 0 },
+      "history": [],
+      "pending": []
+    }
+  ]
+}

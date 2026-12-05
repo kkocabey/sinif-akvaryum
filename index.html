@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sınıf Akvaryumu</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-header">
+    <h1>🐠 Sınıf Akvaryumu</h1>
+    <div class="sub" id="classNameLabel"></div>
+  </div>
+  <div id="app"></div>
+
+  <script src="config.js"></script>
+  <script src="github.js"></script>
+  <script src="avatar.js"></script>
+  <script src="fish.js"></script>
+  <script src="app.js"></script>
+  <script>
+    document.getElementById("classNameLabel").textContent =
+      (window.APP_CONFIG && window.APP_CONFIG.CLASS_NAME) || "";
+  </script>
+</body>
+</html>
