@@ -4,7 +4,7 @@
 // ====================================================================
 window.APP_CONFIG = {
   // GitHub kullanıcı adınız (örn: "kahramankocabey")
-  GITHUB_OWNER: "kahramankocabey",
+  GITHUB_OWNER: "kkocabey",
 
   // Oluşturduğunuz reponun adı (örn: "sinif-akvaryum")
   GITHUB_REPO: "sinif-akvaryum",
