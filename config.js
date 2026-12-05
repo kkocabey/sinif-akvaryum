@@ -27,7 +27,7 @@ window.APP_CONFIG = {
 
   // Öğretmen panosuna girmek için kullanılacak gizli kod.
   // Öğrencilere SADECE kendi giriş kodlarını verin, bunu vermeyin.
-  TEACHER_CODE: "kocabey0599",
+  TEACHER_CODE: "kahraman0599",
 
   // Sınıfın görünen adı (üst başlıkta gösterilir)
   CLASS_NAME: "kocatepe DKAB",
