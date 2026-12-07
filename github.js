@@ -8,10 +8,11 @@ const GH = (() => {
   function authHeaders(extra = {}) {
     const headers = {
       Accept: "application/vnd.github+json",
+      "X-GitHub-Api-Version": "2022-11-28",
       ...extra,
     };
     if (cfg.GITHUB_TOKEN && cfg.GITHUB_TOKEN !== "GITHUB_TOKEN_BURAYA") {
-      headers.Authorization = `Bearer ${cfg.GITHUB_TOKEN}`;
+      headers.Authorization = `token ${cfg.GITHUB_TOKEN}`;
     }
     return headers;
   }
