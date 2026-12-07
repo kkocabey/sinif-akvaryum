@@ -30,8 +30,9 @@ const GH = (() => {
       cache: "no-store",
     });
     if (!res.ok) {
+      const body = await res.text().catch(() => "");
       throw new Error(
-        `Veri okunamadı (HTTP ${res.status}). config.js içindeki GITHUB_OWNER/GITHUB_REPO doğru mu?`
+        `Veri okunamadı (HTTP ${res.status}). ${body.slice(0, 300)}`
       );
     }
     const json = await res.json();
