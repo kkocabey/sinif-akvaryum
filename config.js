@@ -23,7 +23,7 @@ window.APP_CONFIG = {
   // bu yüzden token'a yalnızca bu repoyu ve yalnızca içerik (Contents)
   // iznini verin. Kötüye kullanılırsa GitHub ayarlarından anında iptal
   // edip yenisini oluşturabilirsiniz.
-  GITHUB_TOKEN: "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",
+  GITHUB_TOKEN: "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",
 
   // Öğretmen panosuna girmek için kullanılacak gizli kod.
   // Öğrencilere SADECE kendi giriş kodlarını verin, bunu vermeyin.
